@@ -1,0 +1,8 @@
+const WORDS_PER_MINUTE = 200;
+
+export function calculateReadingTime(content: unknown): string {
+  if (typeof content !== "string" || content.trim() === "") return "1 min read";
+  const words = content.trim().split(/\s+/).length;
+  const minutes = Math.max(1, Math.round(words / WORDS_PER_MINUTE));
+  return `${minutes} min read`;
+}

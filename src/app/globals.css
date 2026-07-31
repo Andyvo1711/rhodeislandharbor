@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-navy: #14232b;
+  --color-harbor: #294853;
+  --color-deep-water: #1e363f;
+  --color-sea-glass: #a9bdb9;
+  --color-salt: #f3f1ea;
+  --color-paper: #faf9f5;
+  --color-brick: #a6523f;
+  --color-coral: #c87a62;
+  --color-sand: #d6cbb9;
+  --color-ink: #1d2426;
+  --color-ink-soft: #4f595b;
+  --color-muted: #6d7778;
+  --color-line: #d2d0c9;
+  --color-white: #ffffff;
+
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), "Courier New", monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: var(--color-ink);
+  }
+
+  a {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brick);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .label-caps {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+
+  .waterline {
+    position: relative;
+  }
+
+  .waterline::after {
+    content: "";
+    display: block;
+    height: 1px;
+    width: 100%;
+    background-color: var(--color-brick);
+    margin-top: 0.35rem;
+  }
+
+  .reading-column {
+    max-width: 42rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--color-brick);
+    color: var(--color-white);
+    padding: 0.5rem 1rem;
+    z-index: 100;
+  }
+
+  .skip-link:focus {
+    left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.prose {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-links: var(--color-harbor);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-quotes: var(--color-ink-soft);
+  --tw-prose-quote-borders: var(--color-brick);
+  --tw-prose-hr: var(--color-line);
+  --tw-prose-bullets: var(--color-brick);
+}
