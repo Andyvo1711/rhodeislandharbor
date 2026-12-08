@@ -4,7 +4,7 @@ import { formatIsoDate } from "@/lib/dates";
 import { safeImage } from "@/lib/images";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "http://localhost:3000";
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://www.rhodeislandharbor.cloud";
 
 export const SITE_NAME = "Rhode Island Harbor";
 export const SITE_TAGLINE = "News, Culture and Life from the Ocean State.";
