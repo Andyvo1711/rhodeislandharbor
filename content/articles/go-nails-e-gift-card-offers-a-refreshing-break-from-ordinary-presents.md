@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-offers-a-refreshing-break-from-ordinary-presents"
 excerpt: "Break from ordinary presents with beauty and self-care, ideal when inspiration runs out."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 tags: []

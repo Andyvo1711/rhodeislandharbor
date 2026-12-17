@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-helps-salon-owners-grow-without-a-stack-of-plastic-c
 excerpt: "Nail salon owners can sell gift value without stocking plastic, gaining cash flow, loyalty and new client benefits along the way."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
